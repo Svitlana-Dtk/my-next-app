@@ -1,0 +1,31 @@
+.layout {
+    display: grid;
+    grid-template-columns: 182px minmax(0, 1fr);
+    min-height: calc(100vh - 70px);
+    background-color: #090909;
+    color: #f5f5f5;
+  }
+  
+  .sidebar {
+    padding: 24px 20px;
+    border-right: 1px solid #bdbdbd;
+  }
+  
+  .content {
+    min-width: 0;
+    padding: 24px 26px;
+  }
+  
+  @media (max-width: 600px) {
+    .layout {
+      grid-template-columns: 130px minmax(0, 1fr);
+    }
+  
+    .sidebar {
+      padding: 20px 12px;
+    }
+  
+    .content {
+      padding: 20px 14px;
+    }
+  }

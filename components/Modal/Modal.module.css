@@ -1,0 +1,65 @@
+.backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+  
+  .modal {
+    position: relative;
+    width: 100%;
+    max-width: 535px;
+    min-height: 115px;
+  
+    padding: 34px;
+    border-radius: 10px;
+  
+    background-color: #ffffff;
+    color: #111111;
+  
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  }
+  
+  .modal h2 {
+    margin: 0 0 4px;
+    color: #111111;
+    font-size: 26px;
+    font-weight: 700;
+  }
+  
+  .modal p {
+    margin: 0;
+    color: #222222;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  .closeButton {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+  
+    padding: 4px 8px;
+    border: none;
+    background: transparent;
+  
+    color: #111111;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .closeButton:hover {
+    color: #777777;
+  }
+  
+  @media (max-width: 600px) {
+    .modal {
+      padding: 30px 22px;
+    }
+  }

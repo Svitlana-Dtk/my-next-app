@@ -1,0 +1,40 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .listItem {
+    padding: 12px 13px;
+    background-color: #393939;
+    border-radius: 14px;
+    color: #f2f2f2;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s ease;
+  }
+  
+  .listItem:hover {
+    background-color: #484848;
+  }
+  
+  .title {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: #f2f2f2;
+  }
+  
+  .content {
+    display: none;
+  }
+  
+  .footer {
+    display: none;
+  }

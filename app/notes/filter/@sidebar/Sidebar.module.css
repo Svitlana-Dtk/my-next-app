@@ -1,0 +1,36 @@
+.sidebar {
+    width: 100%;
+  }
+  
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  
+  .item {
+    width: 100%;
+  }
+  
+  .link {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #f0f0f0;
+    font-size: 16px;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+  }
+  
+  .link:hover {
+    background-color: #393939;
+  }
+  
+  .link:focus-visible {
+    outline: 2px solid #f0f0f0;
+    outline-offset: 2px;
+  }

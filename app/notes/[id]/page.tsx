@@ -86,7 +86,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `Note: ${note.title}`,
       description: note.content.slice(0, 100),
-      url: `https://notehub.com/notes/${id}`,
+      url: `https://my-next-app-mauve-nine.vercel.app/notes/${id}`,
       siteName: 'NoteHub',
       images: [
         {
@@ -97,6 +97,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         },
       ],
       type: 'article',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${note.title}`,
+      description: note.content.slice(0, 3),
+      images: ['https://ac.goit.global/fullstack/react/og-meta.jpg'],
     },
   };
 }

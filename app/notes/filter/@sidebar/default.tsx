@@ -32,22 +32,19 @@ const NotesSidebar = async () => {
 
   return (
     <nav className={css.sidebar}>
+      <Link href='/notes/action/create' className={css.createLink}>
+        Create note
+      </Link>
       <ul className={css.list}>
         <li className={css.item}>
-          <Link
-            href="/notes/filter/all"
-            className={css.link}
-          >
+          <Link href='/notes/filter/all' className={css.link}>
             All notes
           </Link>
         </li>
 
         {categories.map(category => (
           <li key={category.id} className={css.item}>
-            <Link
-              href={`/notes/filter/${category.id}`}
-              className={css.link}
-            >
+            <Link href={`/notes/filter/${category.id}`} className={css.link}>
               {category.name}
             </Link>
           </li>

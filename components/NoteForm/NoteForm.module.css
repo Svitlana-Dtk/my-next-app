@@ -1,0 +1,114 @@
+.form {
+  width: 100%;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  background-color: #242424;
+  border: 1px solid #3a3a3a;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.title {
+  margin: 0 0 4px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #eeeeee;
+  font-size: 15px;
+}
+
+.input,
+.textarea,
+.select {
+  width: 100%;
+  padding: 12px 14px;
+  color: #ffffff;
+  font: inherit;
+  background-color: #353535;
+  border: 1px solid #555555;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+}
+
+.textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.select {
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.button {
+  padding: 10px 22px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+.cancelButton {
+  padding: 10px 22px;
+  color: #ffffff;
+  font-size: 15px;
+  background-color: #555555;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cancelButton:hover {
+  background-color: #6b6b6b;
+}
+
+@media (max-width: 600px) {
+  .form {
+    margin: 20px auto;
+    padding: 22px 18px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .button,
+  .cancelButton {
+    width: 100%;
+  }
+}
